@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="176" viewBox="0 0 960 176">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#101225"/>
+      <stop offset="1" stop-color="#282447"/>
+    </linearGradient>
+    <linearGradient id="grid-fade" x1="175" x2="915" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B7ACF5" stop-opacity="0"/>
+      <stop offset=".78" stop-color="#B7ACF5" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#B7ACF5" stop-opacity=".09"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="180" x2="916" y1="88" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6458AF"/>
+      <stop offset=".56" stop-color="#A995F2"/>
+      <stop offset=".83" stop-color="#DDD1FF"/>
+      <stop offset="1" stop-color="#FBE2CE"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" x="16" y="8" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#B7ACF5" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="960" height="176" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="176" fill="url(#background)"/>
+    <rect x="272" width="688" height="176" fill="url(#grid)"/>
+    <path d="M176 24H920M176 88H920M176 152H920" fill="none" stroke="url(#grid-fade)"/>
+    <path d="M240 0V176M496 0V176M752 0V176" fill="none" stroke="#B7ACF5" stroke-opacity=".08"/>
+
+    <g fill="none" stroke-linecap="round">
+      <path d="M160 105H271C333 105 347 132 410 132S490 46 556 46C620 46 654 100 720 100S791 71 835 71H916"
+            stroke="url(#signal)" stroke-opacity=".28" stroke-width="1.5"/>
+      <path d="M160 96H268C322 96 340 116 398 116C467 116 487 57 555 57S641 113 710 113C766 113 796 81 840 81H916"
+            stroke="url(#signal)" stroke-opacity=".49" stroke-width="1.5"/>
+      <path d="M160 71H282C334 71 355 49 408 49C467 49 487 119 552 119S636 65 700 65C765 65 785 53 830 53H916"
+            stroke="url(#signal)" stroke-opacity=".32" stroke-width="1.5"/>
+      <path d="M160 88H270C326 88 345 68 402 68C466 68 484 103 552 103S637 81 699 81C759 81 786 62 832 62H916"
+            stroke="url(#signal)" stroke-width="2"/>
+    </g>
+    <g fill="#282447" stroke="#BCADF5" stroke-width="1.5">
+      <circle cx="402" cy="68" r="4"/>
+      <circle cx="552" cy="103" r="4"/>
+      <circle cx="699" cy="81" r="4"/>
+    </g>
+    <circle cx="916" cy="62" r="8" fill="none" stroke="#FBE2CE" stroke-opacity=".38"/>
+    <circle cx="916" cy="62" r="3" fill="#FBE2CE"/>
+
+    <rect x="49.5" y="37.5" width="112" height="101" rx="11" fill="#17182F" stroke="#665993"/>
+    <path d="M61 51V48H65M150 125V128H146" fill="none" stroke="#C9B8FA" stroke-opacity=".65" stroke-linecap="round"/>
+    <path d="M70 105L86 70L102 105M77 92H95" fill="none" stroke="#ECE1FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M140 73C136 70 132 70 128 70C120 70 114 74 114 80C114 85 118 88 126 89C135 90 141 92 141 98C141 104 134 108 126 108C120 108 115 106 111 103"
+          fill="none" stroke="#ECE1FF" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <rect x=".5" y=".5" width="959" height="175" rx="15.5" fill="none" stroke="#A598DA" stroke-opacity=".28"/>
+</svg>
