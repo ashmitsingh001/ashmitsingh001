@@ -4,7 +4,10 @@
 
 [Explore my repositories](https://github.com/ashmitsingh001?tab=repositories) · [Get in touch](mailto:ashmitsingh0402@gmail.com)
 
-![](assets/profile-banner.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-banner-still.svg">
+  <img alt="" src="assets/profile-banner.svg">
+</picture>
 
 ## Selected projects
 
